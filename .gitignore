@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environments
+venv/
+.env
+.venv/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing / Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.cache/
+
+# Build / Packaging
+build/
+dist/
+*.tar.gz
+*.whl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Uvicorn / FastAPI
+*.pid
+*.db
+
+# Catalog / Data (if generated dynamically)
+data/*.tmp
